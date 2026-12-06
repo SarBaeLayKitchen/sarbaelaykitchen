@@ -754,8 +754,8 @@
         </div>
 
         <!-- Search, Category Pills & Availability Filter Toggle -->
-        <div class="space-y-3">
-          <div class="flex flex-col md:flex-row gap-3">
+        <div class="space-y-3 hidden">
+          <div class="hidden flex flex-col md:flex-row gap-3">
             <div class="relative flex-1">
               <svg class="w-4 h-4 text-mutedBrown absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"></path></svg>
               <input id="menu-search" type="text" oninput="renderMenu()" placeholder="Search dishes in Burmese or English..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-cream border border-cinnamon/15 text-sm text-cinnamon placeholder:text-mutedBrown/70 focus:outline-none focus:ring-2 focus:ring-amberDuck">
@@ -769,7 +769,7 @@
           </div>
 
           <!-- Category Pills -->
-          <div id="menu-category-pills" class="flex flex-wrap gap-2">
+          <div id="menu-category-pills" class="hidden flex flex-wrap gap-2">
           <button onclick="setCategoryFilter('All')" class="px-3.5 py-2 rounded-xl text-xs font-bold transition bg-amberDuck text-cinnamon shadow-sm">
             All
           </button>
